@@ -1,0 +1,29 @@
+# Auto École Marrakech
+
+> Auto-école agréée à Marrakech, Maroc. Formation au permis de conduire (code de la route +
+> conduite) pour toutes les catégories, avec réussite garantie et moniteurs agréés bilingues
+> (français / arabe). Place this file at the domain root as /llms.txt for AI tools.
+
+## À propos
+Auto École Marrakech forme les conducteurs et les prépare à l'examen du permis marocain.
+Promesse : **réussite garantie** — accompagnement jusqu'à l'obtention, avec heures
+supplémentaires offertes si nécessaire. Plus de 20 ans d'expérience.
+
+## Formations
+- Permis B — Voiture (code + conduite)
+- Permis A — Moto (A1 / A2 / A)
+- Permis C — Poids lourd (camion)
+- Permis D — Bus / transport de personnes
+- Code de la route (préparation à l'examen théorique)
+- Cours de perfectionnement / remise à niveau
+
+## Atouts
+- Réussite garantie · moniteurs agréés · voitures récentes à double commande
+- Horaires flexibles (lun–sam) · facilités de paiement (en plusieurs fois)
+- Au cœur de Marrakech · accompagnement bilingue FR/AR
+
+## Contact
+- Téléphone / WhatsApp : +212 664 17 27 00
+- Adresse : Lotissement Cinco, Rue Al Mouzdalifa, Marrakech, Maroc
+- Horaires : Lun–Ven 08:00–20:00 · Sam 09:00–18:00 · Dim fermé
+- Réservation : en ligne (formulaire) ou via WhatsApp

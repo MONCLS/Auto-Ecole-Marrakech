@@ -1,0 +1,29 @@
+# robots.txt — Auto École Marrakech
+# Place at the DOMAIN ROOT (https://autoecole-marrakech.com/robots.txt)
+
+User-agent: *
+Allow: /
+
+# --- AI assistants & answer engines (explicitly welcomed for discoverability) ---
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://autoecole-marrakech.com/sitemap.xml
